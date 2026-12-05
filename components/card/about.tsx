@@ -6,7 +6,7 @@ export function About() {
       <SectionLabel id="about-heading">About</SectionLabel>
       <p className="text-pretty text-base leading-relaxed text-foreground/90">
         {
-          "I'm a student at the College of Western Idaho, studying Computer Science. Alongside my education, I explore software development by working on programs, tools, and other technology-related projects."
+          "I'm a Computer Science student at the College of Western Idaho. I like understanding how software and computer systems work, and I learn by building programs, tools, and other technology projects."
         }
       </p>
     </section>

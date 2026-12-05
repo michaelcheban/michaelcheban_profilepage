@@ -1,15 +1,19 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
+import { SiteHeader } from '@/components/site/site-header'
 import './globals.css'
 
 const _geistSans = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Michael Cheban',
+  title: {
+    default: 'Michael Cheban',
+    template: '%s — Michael Cheban',
+  },
   description:
-    'Michael Cheban — Computer Science student at the College of Western Idaho, exploring software development through programs and tools.',
+    'Michael Cheban — Computer Science student at the College of Western Idaho interested in software development, programming, computer systems, and technology.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -44,7 +48,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="bg-background">
-      <body className="font-sans antialiased">
+      <body className="flex min-h-svh flex-col font-sans antialiased">
+        <SiteHeader />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

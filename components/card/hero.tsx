@@ -8,7 +8,9 @@ export function Hero() {
         Michael Cheban
       </h1>
       <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
-        Studying Computer Science at the College of Western Idaho.
+        Studying Computer Science at the College of Western Idaho, with an
+        interest in software development, programming, computer systems, and
+        technology.
       </p>
     </header>
   )
