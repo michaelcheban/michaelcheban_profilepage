@@ -33,10 +33,10 @@ const links = [
   },
 ] as const
 
-export function ContactLinks() {
+export function ContactLinks({ label = 'Contact' }: { label?: string }) {
   return (
     <section aria-labelledby="contact-heading" className="flex flex-col gap-4">
-      <SectionLabel id="contact-heading">Contact</SectionLabel>
+      <SectionLabel id="contact-heading">{label}</SectionLabel>
       <ul className="flex flex-col">
         {links.map(({ label, value, href, icon: Icon, external }) => (
           <li key={label} className="border-b border-border last:border-b-0">
