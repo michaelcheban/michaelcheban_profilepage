@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: '%s — Michael Cheban',
   },
   description:
-    'Michael Cheban — Computer Science student at the College of Western Idaho, exploring software development through programs and tools.',
+    'Michael Cheban — Computer Science student at the College of Western Idaho interested in software development, programming, computer systems, and technology.',
   generator: 'v0.app',
   icons: {
     icon: [

@@ -11,6 +11,7 @@ const navItems = [
   { label: 'About', href: '/about' },
   { label: 'Projects', href: '/projects' },
   { label: 'Resume', href: '/resume' },
+  { label: 'Skills', href: '/skills' },
   { label: 'Contact', href: '/contact' },
 ] as const
 
@@ -44,7 +45,7 @@ export function SiteNav() {
 
   return (
     <nav aria-label="Main">
-      <ul className="hidden items-center gap-6 sm:flex">
+      <ul className="hidden items-center gap-5 sm:flex">
         {navItems.map(({ label, href }) => {
           const active = isActive(pathname, href)
           return (

@@ -19,7 +19,7 @@ const links = [
   },
   {
     label: 'Handshake',
-    value: 'joinhandshake.com/profiles/michaelcheban',
+    value: 'app.joinhandshake.com/profiles/michaelcheban',
     href: 'https://app.joinhandshake.com/profiles/michaelcheban',
     icon: Handshake,
     external: true,
